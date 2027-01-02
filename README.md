@@ -6,16 +6,17 @@
 
 [최신 버전 받기](https://github.com/datell1357/cpp-checker-releases/releases/latest)
 
+- 받을 파일: `CPP-Checker-버전-mac-arm64.dmg`
 - macOS 14 이상, Apple Silicon 맥
 - Developer ID 서명과 Apple 공증을 받은 앱
 
 ## 처음 설치
 
 1. 켜져 있는 CPP Checker를 종료합니다(메뉴 막대 → 더 보기 → 종료).
-2. 내려받은 압축을 풀고 `CPP Checker.app`을 응용 프로그램 폴더로 옮깁니다. 이미 있으면 바꿉니다.
-3. 앱을 엽니다.
+2. 내려받은 DMG를 열고 `CPP Checker`를 응용 프로그램 폴더로 끌어 놓습니다. 이미 있으면 바꿉니다.
+3. 응용 프로그램 폴더에서 앱을 엽니다.
 
-내려받은 폴더에서 바로 열면 업데이트할 수 없으니 꼭 옮겨 주세요.
+DMG 안에서 바로 열면 업데이트할 수 없으니 꼭 옮겨 주세요.
 
 ## 업데이트
 
